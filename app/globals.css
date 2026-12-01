@@ -314,3 +314,54 @@ button,a,select{touch-action:manipulation;-webkit-tap-highlight-color:transparen
 
 .guideHighlight{scroll-margin-top:20px}
 .guideTopic{display:block;margin:8px 0 0 18px;padding:5px 10px;color:inherit;background:transparent;border:1px solid var(--line);border-radius:8px;font:inherit;cursor:pointer}
+
+@media(max-width:680px){
+  main:has(>.guideHelp){
+    padding-top:calc(18px + env(safe-area-inset-top, 0px));
+  }
+  .guideHelp{
+    display:block;
+    float:none;
+    margin:0 0 10px auto;
+  }
+  .profileModeBar{
+    width:100%;
+    flex-wrap:wrap;
+    gap:8px;
+  }
+  .profileModeBar strong{
+    max-width:none;
+    overflow-wrap:anywhere;
+    white-space:normal;
+    line-height:1.3;
+  }
+  .profileModeActions{
+    flex:0 1 auto;
+    flex-wrap:wrap;
+  }
+  .editableHeader{
+    min-width:0;
+    flex-wrap:wrap;
+  }
+  .editableHeader>div:first-child{
+    min-width:0;
+    overflow-wrap:anywhere;
+  }
+  .monthBar>div:first-child{
+    display:grid;
+    gap:6px;
+  }
+  .monthBar select{
+    display:block;
+    width:100%;
+    max-width:100%;
+    min-height:42px;
+    font-size:16px;
+  }
+  .monthActions{
+    grid-template-columns:32px minmax(0,1fr) 32px auto;
+  }
+  .monthActions strong{
+    overflow-wrap:break-word;
+  }
+}
